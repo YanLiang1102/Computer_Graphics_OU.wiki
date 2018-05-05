@@ -12,3 +12,6 @@ http://www.opengl-tutorial.org/intermediate-tutorials/tutorial-13-normal-mapping
 
 
 https://www.codementor.io/isaib.cicourel/image-manipulation-in-python-du1089j1u
+
+# why use homogeneous coordinates
+https://www.tomdalling.com/blog/modern-opengl/explaining-homogenous-coordinates-and-projective-geometry/
